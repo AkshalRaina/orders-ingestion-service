@@ -1,0 +1,29 @@
+{
+  "name": "orders-ingestion-service",
+  "version": "1.0.0",
+  "description": "Streams order CSVs to GCS and ingests them into sharded PostgreSQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js | pino-pretty",
+    "migrate": "node scripts/migrate.js",
+    "generate:orders": "node scripts/generate-orders.js"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google-cloud/storage": "^9.0.0",
+    "busboy": "^1.6.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0"
+  },
+  "devDependencies": {
+    "pino-pretty": "^13.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

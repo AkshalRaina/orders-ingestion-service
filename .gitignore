@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Never commit Google credentials / service account keys
+*.json.key
+*-key.json
+*credentials*.json
+service-account*.json
+application_default_credentials.json
+
+*.csv
+*.log
+.DS_Store
